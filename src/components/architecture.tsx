@@ -70,7 +70,7 @@ export function Architecture() {
           </div>
           <div className="grid gap-5 lg:col-span-5 lg:col-start-8">
             <p className="lead">Przemyślana forma, otoczenie jeziora i mazurski krajobraz tworzą kontekst dla miejsca, które można nazwać swoim.</p>
-            <p className="note">Dane wg projektu budowlanego domu typu 1a (Studio Form Architektonicznych PANTEL, 10.2026). Standard wykończenia zostanie przedstawiony w ofercie.</p>
+            <p className="note">Dane wg projektu budowlanego domu typu 1a (wariant 4, Studio Form Architektonicznych PANTEL, 11.2026). Standard wykończenia zostanie przedstawiony w ofercie.</p>
           </div>
         </div>
 
@@ -125,7 +125,7 @@ export function Architecture() {
                 </div>
               ))}
             </div>
-            <p className="note">Powierzchnia użytkowa obejmuje garaż ({m2(totals.garage)}). Przypisanie typów domów do działek podamy w karcie każdego domu.</p>
+            <p className="note">Powierzchnia użytkowa obejmuje garaż ({m2(totals.garage)}). Taras zadaszony ({m2(totals.terrace)}) nie wlicza się do powierzchni użytkowej. Przypisanie typów domów do działek podamy w karcie każdego domu.</p>
             <AskLink hint="Interesuje mnie dom typu 1a." className="btn btn-ghost w-fit">
               Zapytaj o dom typu 1a <span className="arrow" aria-hidden="true">→</span>
             </AskLink>

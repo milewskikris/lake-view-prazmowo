@@ -98,7 +98,7 @@ export function Hero() {
     <section aria-labelledby="hero-h" className="relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-smola text-jasny">
       <Image
         src={images.wizualizacja}
-        alt="Wizualizacja domu typu 1a od strony ogrodu: ciemne drewniane deskowanie, wysokie przeszklenie salonu, taras z leżakami i wanną ogrodową wśród zieleni"
+        alt="Wizualizacja domu typu 1a od strony ogrodu: ciemne drewniane deskowanie, wysokie przeszklenie salonu, taras z leżakami i balią ogrodową wśród zieleni"
         fill
         preload
         quality={85}
@@ -186,9 +186,9 @@ export function Vision() {
           <div className="grid content-between gap-10 md:col-span-6 md:col-start-7 md:pt-[22%]">
             <figure data-reveal="img">
               <div className="relative aspect-[16/11] overflow-hidden">
-                <Image src={images.detalElewacja} alt="Wizualizacja: detal ciemnego, pionowego i ukośnego deskowania szczytu" fill sizes="(min-width: 768px) 48vw, 100vw" placeholder="blur" className="object-cover object-[50%_35%]" />
+                <Image src={images.detalElewacja} alt="Wizualizacja: skrzydło z sauną w ciemnym drewnianym deskowaniu, z ażurowym szczytem i przeszkleniem poddasza" fill sizes="(min-width: 768px) 48vw, 100vw" placeholder="blur" className="object-cover object-[50%_35%]" />
               </div>
-              <figcaption className="figcap mt-4">Smołowane deskowanie i cegła</figcaption>
+              <figcaption className="figcap mt-4">Skrzydło z sauną · ciemne drewno</figcaption>
             </figure>
             <blockquote className="border-l border-mosiadz/60 pl-6" data-reveal>
               <p className="serif-accent text-[clamp(1.5rem,2.4vw,2.1rem)] leading-snug">Mazurski krajobraz jako część codzienności, nie widok zza płotu.</p>
@@ -203,8 +203,8 @@ export function Vision() {
 /* =========================== 3. DOM TYPU 1A – blok projektu =========================== */
 const HOUSE_FACTS = [
   { icon: "area" as const, value: m2(totals.total), label: "Powierzchnia użytkowa" },
-  { icon: "fireplace" as const, value: "Salon z kominkiem", label: "+ 4 pokoje" },
-  { icon: "spa" as const, value: "Sauna i jacuzzi", label: "Strefa spa w domu" },
+  { icon: "fireplace" as const, value: "Salon 28,74 m²", label: "Sypialnia i 3 pokoje" },
+  { icon: "spa" as const, value: "Sauna w domu", label: "3 łazienki" },
   { icon: "garage" as const, value: "Garaż", label: m2(totals.garage) },
 ];
 
@@ -401,7 +401,7 @@ export function LakeLife() {
           <Shot src={images.wizualizacja} alt="Wizualizacja: dom typu 1a w ogrodzie, popołudniowe światło na tarasie" caption="Popołudnie w ogrodzie · wizualizacja" sizes="(min-width: 768px) 58vw, 100vw" position="70% 50%" className="col-span-2 aspect-[4/3] md:col-span-7 md:row-span-3 md:aspect-auto" />
           <PhotoSlot label="Miejsce na fotografię: poranna tafla Jeziora Jagodnego" className="md:col-span-5 md:row-span-2" />
           <Shot src={images.detalLezaki} alt="Wizualizacja: leżaki na tarasie przed przeszklonym salonem" caption="Taras przed salonem · wizualizacja" sizes="(min-width: 768px) 42vw, 50vw" className="md:col-span-5 md:row-span-2" />
-          <Shot src={images.detalTaras} alt="Wizualizacja: drewniana wanna ogrodowa na tarasie" caption="Jacuzzi ogrodowe · wizualizacja" sizes="(min-width: 768px) 34vw, 100vw" className="col-span-2 md:col-span-4 md:row-span-2" />
+          <Shot src={images.detalTaras} alt="Wizualizacja: drewniana balia ogrodowa na tarasie przy saunie" caption="Taras z balią · wizualizacja" sizes="(min-width: 768px) 34vw, 100vw" className="col-span-2 md:col-span-4 md:row-span-2" />
           <PhotoSlot label="Miejsce na fotografię: pomost" className="md:col-span-3" />
           <PhotoSlot label="Miejsce na fotografię: mazurska zieleń" className="md:col-span-3" />
         </div>
